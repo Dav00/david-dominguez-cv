@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>David Dominguez Carpio — Software Engineer (Backend / DevOps)</title>
+  <meta name="description" content="CV of David Dominguez Carpio, a software engineer focused on backend and DevOps: Java, Spring Boot, Kubernetes and observability. Based in Madrid and open to new opportunities.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="David Dominguez Carpio — Software Engineer (Backend / DevOps)">
+  <meta property="og:description" content="CV of David Dominguez Carpio, a software engineer focused on backend and DevOps: Java, Spring Boot, Kubernetes and observability. Based in Madrid and open to new opportunities.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23141414'/%3E%3Ctext x='32' y='45' font-family='Georgia, serif' font-style='italic' font-size='36' text-anchor='middle' fill='%23ffffff'%3ED%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Applies the language before the page is painted (no flash of the other
+       language). Priority: ?lang=es|en in the URL, then the saved preference,
+       then the browser language. */
+    (function () {
+      var stored = null;
+      try { stored = window.localStorage; } catch (error) { /* Storage blocked: use the browser language. */ }
+
+      var lang = null;
+      try { lang = new URLSearchParams(window.location.search).get('lang'); } catch (error) { lang = null; }
+      if (lang !== 'en' && lang !== 'es') {
+        try { lang = stored && stored.getItem('cv-lang'); } catch (error) { lang = null; }
+      }
+
+      if (lang !== 'en' && lang !== 'es') {
+        lang = (navigator.language || '').toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
+      }
+      document.documentElement.lang = lang;
+    })();
+  </script>
+</head>
+<body>
+  <header class="masthead wrap">
+    <div class="masthead__bar">
+      <p class="masthead__kicker">
+        <span lang="en">Curriculum vitae · Madrid, Spain</span>
+        <span lang="es">Curriculum vitae · Madrid, España</span>
+      </p>
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      </div>
+    </div>
+
+    <h1>David Dominguez Carpio</h1>
+    <p class="masthead__role">
+      <span lang="en">Software Engineer</span>
+      <span lang="es">Ingeniero de software</span>
+      <span class="masthead__role-sep" aria-hidden="true">·</span>
+      Backend / DevOps
+    </p>
+    <p class="masthead__status">
+      <span lang="en">Open to new opportunities</span>
+      <span lang="es">Abierto a nuevas oportunidades</span>
+    </p>
+
+    <nav class="masthead__nav" aria-labelledby="nav-label">
+      <span class="visually-hidden" id="nav-label">
+        <span lang="en">Sections</span>
+        <span lang="es">Secciones</span>
+      </span>
+      <a href="#experiencia"><span lang="en">Experience</span><span lang="es">Experiencia</span></a>
+      <a href="#habilidades"><span lang="en">Skills</span><span lang="es">Habilidades</span></a>
+      <a href="#formacion"><span lang="en">Education</span><span lang="es">Formación</span></a>
+      <a href="#contacto"><span lang="en">Contact</span><span lang="es">Contacto</span></a>
+      <a href="assets/David-Dominguez-Carpio-CV.pdf" download data-cv-download>
+        <span lang="en">Download CV (PDF)</span>
+        <span lang="es">Descargar CV (PDF)</span>
+      </a>
+    </nav>
+  </header>
+
+  <div class="wrap" aria-hidden="true"><div class="rule-double"></div></div>
+
+  <div class="wrap layout">
+    <main class="main" id="main">
+      <div class="lead">
+        <p lang="en">I'm a backend and DevOps software engineer. For the past five years I've been building and maintaining Java and Spring Boot services across trading, banking, blockchain and energy. I'm currently at Trading 212, on the Accounting and Reporting team. I'm comfortable moving between code and infrastructure: Kubernetes, HashiCorp Vault, and observability with Prometheus, Grafana and Alertmanager.</p>
+        <p lang="es">Soy ingeniero de software backend y DevOps. Durante los últimos cinco años he construido y mantenido servicios en Java y Spring Boot en sectores como el trading, la banca, el blockchain y la energía. Ahora mismo estoy en Trading 212, en el equipo de Accounting and Reporting. Me muevo cómodo entre el código y la infraestructura: Kubernetes, HashiCorp Vault y la observabilidad con Prometheus, Grafana y Alertmanager.</p>
+      </div>
+
+      <!-- ===================== Experience ===================== -->
+      <section class="section" id="experiencia" aria-labelledby="experiencia-title">
+        <h2 class="section__title" id="experiencia-title">
+          <span lang="en">Experience</span>
+          <span lang="es">Experiencia</span>
+        </h2>
+
+        <ol class="jobs">
+          <li class="job">
+            <div class="job__logo">
+              <img class="logo--wide" src="assets/logos/trading212.svg" alt="Trading 212" width="158" height="20">
+            </div>
+            <div class="job__head">
+              <h3><a href="https://www.trading212.com/" target="_blank" rel="noopener noreferrer">Trading 212</a></h3>
+              <p class="job__dates">
+                <span lang="en"><time datetime="2025-11">Nov 2025</time> — Present</span>
+                <span lang="es"><time datetime="2025-11">nov 2025</time> — Actualidad</span>
+              </p>
+            </div>
+            <div class="job__body">
+              <p class="job__role">Software Engineer <span class="job__detail">(Backend / DevOps)</span></p>
+              <p class="job__meta">Fintech · <span lang="en">Remote</span><span lang="es">Remoto</span></p>
+              <ul class="job__bullets" lang="en">
+                <li>Implement and maintain software for the Accounting and Reporting team.</li>
+              </ul>
+              <ul class="job__bullets" lang="es">
+                <li>Implementación y mantenimiento de software para el equipo de Accounting and Reporting.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="job__logo">
+              <img src="assets/logos/clavium.svg" alt="Clavium" width="803" height="210">
+            </div>
+            <div class="job__head">
+              <h3><a href="https://www.clavium.io/" target="_blank" rel="noopener noreferrer">Clavium</a></h3>
+              <p class="job__dates">
+                <span lang="en"><time datetime="2024-02">Feb 2024</time> — <time datetime="2025-11">Nov 2025</time></span>
+                <span lang="es"><time datetime="2024-02">feb 2024</time> — <time datetime="2025-11">nov 2025</time></span>
+              </p>
+            </div>
+            <div class="job__body">
+              <p class="job__role">Software Engineer <span class="job__detail">(Backend / DevOps)</span></p>
+              <p class="job__meta">Blockchain · <span lang="en">Hybrid, Madrid</span><span lang="es">Híbrido, Madrid</span></p>
+              <ul class="job__bullets" lang="en">
+                <li>Maintain the company's HashiCorp Vault.</li>
+                <li>Maintain and develop new features for the microservices owned by my team.</li>
+                <li>Worked on the infrastructure of blockchain peers using Kubernetes.</li>
+                <li>Created new Kubernetes manifests for our different areas of responsibility.</li>
+                <li>Updated existing tests (E2E, system tests…) with Spring Boot and JUnit.</li>
+              </ul>
+              <ul class="job__bullets" lang="es">
+                <li>Mantenimiento del HashiCorp Vault de la empresa.</li>
+                <li>Mantenimiento y desarrollo de nuevas funcionalidades en los microservicios de los que se encarga mi equipo.</li>
+                <li>Trabajo en la infraestructura de nodos de blockchain con Kubernetes.</li>
+                <li>Creación de nuevos manifiestos de Kubernetes para nuestras distintas áreas de responsabilidad.</li>
+                <li>Actualización de tests existentes (E2E, tests de sistema…) con Spring Boot y JUnit.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="job__logo">
+              <img src="assets/logos/vumi.png" alt="Vumi" width="2314" height="446">
+            </div>
+            <div class="job__head">
+              <h3><a href="https://www.vumi.io/" target="_blank" rel="noopener noreferrer">Vumi</a></h3>
+              <p class="job__dates">
+                <span lang="en"><time datetime="2023-02">Feb 2023</time> — <time datetime="2023-12">Dec 2023</time></span>
+                <span lang="es"><time datetime="2023-02">feb 2023</time> — <time datetime="2023-12">dic 2023</time></span>
+              </p>
+            </div>
+            <div class="job__body">
+              <p class="job__role">Software Engineer</p>
+              <p class="job__meta">Fintech · <span lang="en">Remote</span><span lang="es">Remoto</span></p>
+              <ul class="job__bullets" lang="en">
+                <li>First employee of the company.</li>
+                <li>Developed new core features with Spring Boot and Java 11.</li>
+                <li>Implemented Prometheus, Grafana and Alertmanager in the project.</li>
+              </ul>
+              <ul class="job__bullets" lang="es">
+                <li>Primer empleado de la empresa.</li>
+                <li>Desarrollo de nuevas funcionalidades principales con Spring Boot y Java 11.</li>
+                <li>Implantación de Prometheus, Grafana y Alertmanager en el proyecto.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="job__logo">
+              <img src="assets/logos/babel.svg" alt="Babel" width="527" height="129">
+            </div>
+            <div class="job__head">
+              <h3><a href="https://babelgroup.com/" target="_blank" rel="noopener noreferrer">Babel</a> <span class="job__note">(<span lang="en">ING Bank project</span><span lang="es">proyecto para ING Bank</span>)</span></h3>
+              <p class="job__dates">
+                <span lang="en"><time datetime="2022-03">Mar 2022</time> — <time datetime="2023-02">Feb 2023</time></span>
+                <span lang="es"><time datetime="2022-03">mar 2022</time> — <time datetime="2023-02">feb 2023</time></span>
+              </p>
+            </div>
+            <div class="job__body">
+              <p class="job__role">Software Engineer</p>
+              <p class="job__meta"><span lang="en">Banking</span><span lang="es">Banca</span> · <span lang="en">Remote</span><span lang="es">Remoto</span></p>
+              <ul class="job__bullets" lang="en">
+                <li>Developed new features and maintained legacy ones with Spring Boot and Java 11.</li>
+                <li>Implemented automated tests with the Karate framework.</li>
+                <li>Updated and created Grafana dashboards and Prometheus alerts, improving the project's visibility.</li>
+              </ul>
+              <ul class="job__bullets" lang="es">
+                <li>Desarrollo de nuevas funcionalidades y mantenimiento de las existentes (código legacy) con Spring Boot y Java 11.</li>
+                <li>Implementación de tests automáticos con el framework Karate.</li>
+                <li>Actualización y creación de dashboards de Grafana y alertas de Prometheus, mejorando la visibilidad del proyecto.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="job__logo">
+              <img class="logo--wide" src="assets/logos/minsait.svg" alt="Minsait" width="150" height="16">
+            </div>
+            <div class="job__head">
+              <h3><a href="https://www.minsait.com/" target="_blank" rel="noopener noreferrer">Minsait</a></h3>
+              <p class="job__dates">
+                <span lang="en"><time datetime="2021-12">Dec 2021</time> — <time datetime="2022-03">Mar 2022</time></span>
+                <span lang="es"><time datetime="2021-12">dic 2021</time> — <time datetime="2022-03">mar 2022</time></span>
+              </p>
+            </div>
+            <div class="job__body">
+              <p class="job__role">Software Engineer</p>
+              <p class="job__meta"><span lang="en">Remote</span><span lang="es">Remoto</span></p>
+              <ul class="job__bullets" lang="en">
+                <li>Completed a Spring Boot bootcamp.</li>
+              </ul>
+              <ul class="job__bullets" lang="es">
+                <li>Realicé un bootcamp de Spring Boot.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="job__logo">
+              <img src="assets/logos/nttdata.svg" alt="NTT DATA" width="340" height="70">
+            </div>
+            <div class="job__head">
+              <h3><a href="https://www.nttdata.com/global/en/" target="_blank" rel="noopener noreferrer">NTT DATA</a> <span class="job__note">(<span lang="en">Enagás project</span><span lang="es">proyecto Enagás</span>)</span></h3>
+              <p class="job__dates">
+                <span lang="en"><time datetime="2021-03">Mar 2021</time> — <time datetime="2021-12">Dec 2021</time></span>
+                <span lang="es"><time datetime="2021-03">mar 2021</time> — <time datetime="2021-12">dic 2021</time></span>
+              </p>
+            </div>
+            <div class="job__body">
+              <p class="job__role">Software Engineer</p>
+              <p class="job__meta"><span lang="en">Energy</span><span lang="es">Energía</span> · <span lang="en">Remote</span><span lang="es">Remoto</span></p>
+              <ul class="job__bullets" lang="en">
+                <li>Trained new colleagues on the functional side of the application.</li>
+                <li>Corrective maintenance on the database and migration of legacy code.</li>
+                <li>Developed new features with Java 8 and the Spring framework.</li>
+              </ul>
+              <ul class="job__bullets" lang="es">
+                <li>Formación de nuevos compañeros en la parte funcional de la aplicación.</li>
+                <li>Tareas de mantenimiento correctivo sobre la base de datos y migración de código legacy.</li>
+                <li>Desarrollo de nuevas funcionalidades con Java 8 y Spring.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ===================== Education ===================== -->
+      <section class="section" id="formacion" aria-labelledby="formacion-title">
+        <h2 class="section__title" id="formacion-title">
+          <span lang="en">Education</span>
+          <span lang="es">Formación</span>
+        </h2>
+
+        <article class="job job--plain">
+          <div class="job__head">
+            <h3>IES Clara del Rey</h3>
+            <p class="job__dates">
+              <span lang="en"><time datetime="2021-06">Jun 2021</time></span>
+              <span lang="es"><time datetime="2021-06">jun 2021</time></span>
+            </p>
+          </div>
+          <div class="job__body">
+            <p class="job__role">FP2 · Desarrollo de Aplicaciones Multiplataforma</p>
+            <p class="job__meta"><span lang="en">Higher vocational training in multi-platform application development · Madrid</span><span lang="es">Formación profesional de grado superior · Madrid</span></p>
+            <ul class="job__bullets" lang="en">
+              <li>Object-oriented programming fundamentals (mainly Java 8 and JavaScript ES6), plus CSS3 and HTML5.</li>
+              <li>Databases: normalization and complex queries.</li>
+              <li>CRUD applications with Spring Boot.</li>
+              <li>Git Flow workflow.</li>
+            </ul>
+            <ul class="job__bullets" lang="es">
+              <li>Fundamentos de programación orientada a objetos (principalmente Java 8 y JavaScript ES6), además de CSS3 y HTML5.</li>
+              <li>Bases de datos: normalización y consultas complejas.</li>
+              <li>CRUDs con Spring Boot.</li>
+              <li>Flujo de trabajo con Git Flow.</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- ===================== Contact ===================== -->
+      <section class="section contact" id="contacto" aria-labelledby="contacto-title">
+        <h2 class="section__title" id="contacto-title">
+          <span lang="en">Contact</span>
+          <span lang="es">Contacto</span>
+        </h2>
+        <p class="contact__text" lang="en">If you're hiring or just want to get in touch, write to me.</p>
+        <p class="contact__text" lang="es">Si estás contratando o simplemente quieres contactar conmigo, escríbeme.</p>
+        <p class="contact__mail"><a href="mailto:ddomicar@gmail.com">ddomicar@gmail.com</a></p>
+        <p class="contact__phone"><a href="https://www.linkedin.com/in/david-dominguez-carpio-70a82332b/" target="_blank" rel="me noopener noreferrer">LinkedIn</a></p>
+      </section>
+    </main>
+
+    <aside class="sidebar" aria-labelledby="sidebar-title">
+      <span class="visually-hidden" id="sidebar-title">
+        <span lang="en">Profile</span>
+        <span lang="es">Perfil</span>
+      </span>
+
+      <section class="side" aria-labelledby="side-contact-title">
+        <h2 class="side__title" id="side-contact-title">
+          <span lang="en">Contact</span>
+          <span lang="es">Contacto</span>
+        </h2>
+        <ul class="side__list">
+          <li><a href="mailto:ddomicar@gmail.com">ddomicar@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/david-dominguez-carpio-70a82332b/" target="_blank" rel="me noopener noreferrer">linkedin.com/in/david-dominguez-carpio-70a82332b</a></li>
+          <li><span lang="en">Madrid, Spain</span><span lang="es">Madrid, España</span></li>
+          <li class="no-print"><a href="assets/David-Dominguez-Carpio-CV.pdf" download data-cv-download><span lang="en">Download CV (PDF)</span><span lang="es">Descargar CV (PDF)</span></a></li>
+        </ul>
+      </section>
+
+      <section class="side" aria-labelledby="side-languages-title">
+        <h2 class="side__title" id="side-languages-title">
+          <span lang="en">Languages</span>
+          <span lang="es">Idiomas</span>
+        </h2>
+        <ul class="side__list">
+          <li><span lang="en">Spanish — native</span><span lang="es">Español — nativo</span></li>
+          <li><span lang="en">English — C1/B2</span><span lang="es">Inglés — C1/B2</span></li>
+        </ul>
+      </section>
+
+      <section class="side" aria-labelledby="side-skills-title">
+        <h2 class="side__title" id="side-skills-title">
+          <span lang="en">Skills</span>
+          <span lang="es">Habilidades</span>
+        </h2>
+        <dl class="skills">
+          <div>
+            <dt><span lang="en">Languages</span><span lang="es">Lenguajes</span></dt>
+            <dd>Java (8, 11), JavaScript (ES6), SQL</dd>
+          </div>
+          <div>
+            <dt><span lang="en">Backend</span><span lang="es">Backend</span></dt>
+            <dd>Spring Boot, Spring Framework, Hibernate, JPA, Kafka, JAXB, MapStruct, Thymeleaf</dd>
+          </div>
+          <div>
+            <dt><span lang="en">DevOps &amp; cloud</span><span lang="es">DevOps y cloud</span></dt>
+            <dd>Kubernetes, Docker, OpenShift, AWS, Azure DevOps, GitHub Actions, HashiCorp Vault</dd>
+          </div>
+          <div>
+            <dt><span lang="en">Testing</span><span lang="es">Testing</span></dt>
+            <dd>JUnit, Karate, SonarQube, Checkmarx</dd>
+          </div>
+          <div>
+            <dt><span lang="en">Observability</span><span lang="es">Observabilidad</span></dt>
+            <dd>Prometheus, Grafana, Alertmanager</dd>
+          </div>
+          <div>
+            <dt><span lang="en">Tools &amp; practices</span><span lang="es">Herramientas y prácticas</span></dt>
+            <dd>Git, Git Flow, Maven, <span lang="en">Agile methodology</span><span lang="es">metodología ágil</span></dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="side" aria-labelledby="side-soft-title">
+        <h2 class="side__title" id="side-soft-title">
+          <span lang="en">Soft skills</span>
+          <span lang="es">Competencias</span>
+        </h2>
+        <p class="side__text" lang="en">Teamwork, problem-solving, communication, open to criticism.</p>
+        <p class="side__text" lang="es">Trabajo en equipo, resolución de problemas, comunicación, abierto a la crítica.</p>
+      </section>
+
+      <section class="side" aria-labelledby="side-interests-title">
+        <h2 class="side__title" id="side-interests-title">
+          <span lang="en">Interests</span>
+          <span lang="es">Intereses</span>
+        </h2>
+        <p class="side__text" lang="en">Guitar, videogames, investing.</p>
+        <p class="side__text" lang="es">Guitarra, videojuegos, inversión.</p>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="wrap footer">
+    <p>© <span id="year">2026</span> David Dominguez Carpio</p>
+    <p class="footer__note">
+      <span lang="en">Company logos are trademarks of their respective owners.</span>
+      <span lang="es">Los logos son marcas registradas de sus respectivas propietarias.</span>
+    </p>
+    <button class="linklike" type="button" data-print>
+      <span lang="en">Print / Save as PDF</span>
+      <span lang="es">Imprimir / Guardar en PDF</span>
+    </button>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Carpetas de prueba y fuentes de logos: no se publican
+_preview/
+assets/logos-src/
+
+# Archivos del sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
