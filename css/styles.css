@@ -465,6 +465,18 @@ button {
   background: var(--muted);
 }
 
+.job__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-top: 14px;
+  font-size: 0.95rem;
+}
+
+.job__links a {
+  text-underline-offset: 3px;
+}
+
 /* ---------- Contact ---------- */
 .contact__text {
   max-width: 46ch;
@@ -772,6 +784,11 @@ button {
   .job__bullets {
     margin-top: 1.5mm;
     gap: 1mm;
+  }
+
+  .job__links {
+    margin-top: 1.5mm;
+    font-size: 9pt;
   }
 
   .footer {
