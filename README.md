@@ -14,7 +14,7 @@ Haz doble clic en `index.html`.
 | `index.html` | Todo el contenido de la página |
 | `css/styles.css` | Estilos y versión para imprimir |
 | `js/main.js` | Cambio de idioma (con `?lang=es` / `?lang=en` en la URL) y descarga del CV |
-| `assets/` | Logos, tipografías y el PDF del CV |
+| `assets/` | Logos, capturas de proyectos, tipografías y el PDF del CV |
 
 ## Añadir el PDF del CV
 
