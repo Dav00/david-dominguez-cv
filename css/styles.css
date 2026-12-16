@@ -465,6 +465,29 @@ button {
   background: var(--muted);
 }
 
+.job__shot {
+  margin: 18px 0 0;
+  max-width: 100%;
+}
+
+.job__shot a {
+  display: block;
+  border: 1px solid var(--rule);
+  background: #0d1117;
+}
+
+.job__shot img {
+  width: 100%;
+  height: auto;
+}
+
+.job__shot figcaption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
 .job__links {
   display: flex;
   flex-wrap: wrap;
@@ -784,6 +807,16 @@ button {
   .job__bullets {
     margin-top: 1.5mm;
     gap: 1mm;
+  }
+
+  .job__shot {
+    margin-top: 3mm;
+    break-inside: avoid;
+  }
+
+  .job__shot figcaption {
+    margin-top: 1.5mm;
+    font-size: 8pt;
   }
 
   .job__links {
